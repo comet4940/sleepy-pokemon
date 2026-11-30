@@ -1,5 +1,5 @@
 {
-  "showing": "snorlax-unbroken-bonds-158-214",
+  "showing": "bulbasaur-stellar-crown-143-142",
   "current": {
     "startsOn": "2026-10-25",
     "cards": [
@@ -38,6 +38,10 @@
     {
       "week": "2026-11-22",
       "card": "snorlax-unbroken-bonds-158-214"
+    },
+    {
+      "week": "2026-11-29",
+      "card": "bulbasaur-stellar-crown-143-142"
     }
   ]
 }
