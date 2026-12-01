@@ -1,0 +1,141 @@
+{
+  "cards": [
+    {
+      "apiId": "sv6-26",
+      "tcgdexId": "",
+      "name": "Vulpix",
+      "pokemon": "Vulpix",
+      "setName": "Twilight Masquerade",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv6",
+      "number": "026/167",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "sowsow",
+      "imageSmall": "/assets/cards/vulpix-twilight-masquerade-026-167-small.webp",
+      "imageLarge": "/assets/cards/vulpix-twilight-masquerade-026-167.webp",
+      "setReleaseDate": "2024/05/24",
+      "whyItBelongs": "Curled up among the greenery, Vulpix has found a cozy little spot for a woodland snooze. Those tucked-in tails make the whole clearing feel extra peaceful.",
+      "createdAt": "2026-10-15T16:48:00.000Z",
+      "updatedAt": "2026-10-19T17:26:41.254Z",
+      "slug": "vulpix-twilight-masquerade-026-167",
+      "moods": [
+        "Face-Plant"
+      ],
+      "searchKeywords": [
+        "fox"
+      ]
+    },
+    {
+      "apiId": "sv6-136",
+      "tcgdexId": "",
+      "name": "Snorlax",
+      "pokemon": "Snorlax",
+      "setName": "Twilight Masquerade",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv6",
+      "number": "136/167",
+      "rarity": "Uncommon",
+      "language": "English",
+      "artist": "Souichirou Gunjima",
+      "imageSmall": "/assets/cards/snorlax-twilight-masquerade-136-167-small.webp",
+      "imageLarge": "/assets/cards/snorlax-twilight-masquerade-136-167.webp",
+      "setReleaseDate": "2024/05/24",
+      "whyItBelongs": "Its flavor text says eating things off the ground doesn’t bother Snorlax at all. Neither, apparently, does sleeping on it: Snorlax has plopped down on the pavement in front of a big red-and-white building, eyes shut, mouth wide open, one paw resting on its belly.",
+      "createdAt": "2026-11-04T00:15:28.000Z",
+      "updatedAt": "2026-11-04T00:15:28.000Z",
+      "slug": "snorlax-twilight-masquerade-136-167",
+      "moods": [
+        "Town Naps"
+      ],
+      "searchKeywords": []
+    },
+    {
+      "apiId": "sv6-182",
+      "tcgdexId": "",
+      "name": "Probopass",
+      "pokemon": "Probopass",
+      "setName": "Twilight Masquerade",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv6",
+      "number": "182/167",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "Kariya",
+      "imageSmall": "/assets/cards/probopass-twilight-masquerade-182-167-small.webp",
+      "imageLarge": "/assets/cards/probopass-twilight-masquerade-182-167.webp",
+      "setReleaseDate": "2024/05/24",
+      "whyItBelongs": "Probopass's top has slid down over its eyes, and nobody seems to mind: in Kariya's busy plaza an umbrella has been propped over it, flowers sprout from its head and its Mini-Noses rest at its sides while the crowd goes about its day.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "probopass-twilight-masquerade-182-167",
+      "moods": [
+        "Town Naps"
+      ],
+      "searchKeywords": [
+        "full art"
+      ]
+    },
+    {
+      "apiId": "sv6-187",
+      "tcgdexId": "",
+      "name": "Chansey",
+      "pokemon": "Chansey",
+      "setName": "Twilight Masquerade",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv6",
+      "number": "187/167",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "Toshinao Aoki",
+      "imageSmall": "/assets/cards/chansey-twilight-masquerade-187-167-small.webp",
+      "imageLarge": "/assets/cards/chansey-twilight-masquerade-187-167.webp",
+      "setReleaseDate": "2024/05/24",
+      "whyItBelongs": "Chansey bustles through the bright Pokemon Center while Snorlax has simply nodded off on the tiled floor. The room carries on around it, making that unbothered floor nap the perfect cozy sleeper cameo.",
+      "createdAt": "2026-10-13T18:21:39.000Z",
+      "updatedAt": "2026-10-15T15:36:47.071Z",
+      "slug": "chansey-twilight-masquerade-187-167",
+      "moods": [
+        "Cameo Sleepers"
+      ],
+      "searchKeywords": [
+        "full art",
+        "indoor",
+        "inside"
+      ]
+    },
+    {
+      "apiId": "sv6-188",
+      "tcgdexId": "sv6-188",
+      "name": "Eevee",
+      "pokemon": "Eevee",
+      "setName": "Twilight Masquerade",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv6",
+      "number": "188/167",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "Narumi Sato",
+      "imageSmall": "/assets/cards/eevee-twilight-masquerade-188-167-small.webp",
+      "imageLarge": "/assets/cards/eevee-twilight-masquerade-188-167.webp",
+      "setReleaseDate": "2024/05/24",
+      "whyItBelongs": "In a room packed with energetic, scampering Eevees tumbling over tables and knocking over books, one little guy in the bottom-right corner has opted out of the chaos entirely. Curled up into a tiny ball on a plush cushion with eyes tightly shut, this Eevee represents peak unbothered comfort.",
+      "createdAt": "2026-09-21T00:00:00.000Z",
+      "updatedAt": "2026-10-18T14:34:46.873Z",
+      "slug": "eevee-twilight-masquerade-188-167",
+      "moods": [
+        "Face-Plant",
+        "Hug Buddy",
+        "Couch & Cushion"
+      ],
+      "searchKeywords": [
+        "full art",
+        "fox",
+        "indoor",
+        "inside",
+        "home",
+        "house"
+      ]
+    }
+  ]
+}

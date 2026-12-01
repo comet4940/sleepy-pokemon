@@ -1,6 +1,160 @@
 {
   "cards": [
     {
+      "apiId": "sv6-182",
+      "tcgdexId": "",
+      "name": "Probopass",
+      "pokemon": "Probopass",
+      "setName": "Twilight Masquerade",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv6",
+      "number": "182/167",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "Kariya",
+      "imageSmall": "/assets/cards/probopass-twilight-masquerade-182-167-small.webp",
+      "imageLarge": "/assets/cards/probopass-twilight-masquerade-182-167.webp",
+      "setReleaseDate": "2024/05/24",
+      "whyItBelongs": "Probopass's top has slid down over its eyes, and nobody seems to mind: in Kariya's busy plaza an umbrella has been propped over it, flowers sprout from its head and its Mini-Noses rest at its sides while the crowd goes about its day.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "probopass-twilight-masquerade-182-167",
+      "moods": [
+        "Town Naps"
+      ],
+      "searchKeywords": [
+        "full art"
+      ]
+    },
+    {
+      "apiId": "rsv10pt5-137",
+      "tcgdexId": "",
+      "name": "Liepard",
+      "pokemon": "Liepard",
+      "setName": "White Flare",
+      "setSeries": "Scarlet & Violet",
+      "setId": "rsv10pt5",
+      "number": "137/086",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "matazo",
+      "imageSmall": "/assets/cards/liepard-white-flare-137-086-small.webp",
+      "imageLarge": "/assets/cards/liepard-white-flare-137-086.webp",
+      "setReleaseDate": "2025/07/18",
+      "whyItBelongs": "Liepard is draped over a thick branch in dappled shade, one paw and its long tail hanging loose, its eyes narrowed nearly shut. Not quite asleep, perhaps, but well on its way.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "liepard-white-flare-137-086",
+      "moods": [
+        "Treetop Naps"
+      ],
+      "searchKeywords": [
+        "full art",
+        "cat",
+        "kitty",
+        "kitten"
+      ]
+    },
+    {
+      "apiId": "me2pt5-163",
+      "tcgdexId": "",
+      "name": "Larry's Dunsparce",
+      "pokemon": "Dunsparce",
+      "setName": "Ascended Heroes",
+      "setSeries": "Mega Evolution",
+      "setId": "me2pt5",
+      "number": "163/217",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "0313",
+      "imageSmall": "/assets/cards/larry-s-dunsparce-ascended-heroes-163-217-small.webp",
+      "imageLarge": "/assets/cards/larry-s-dunsparce-ascended-heroes-163-217.webp",
+      "setReleaseDate": "2026/01/30",
+      "whyItBelongs": "Larry's Dunsparce has flopped belly-down on the floor of a quiet restaurant, eyes shut in two flat lines and wings folded, tucked under the counter while Larry, in the corner, looks about as tired as ever.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "larry-s-dunsparce-ascended-heroes-163-217",
+      "moods": [
+        "Face-Plant"
+      ],
+      "searchKeywords": [
+        "indoor",
+        "inside"
+      ]
+    },
+    {
+      "apiId": "sv10-159",
+      "tcgdexId": "",
+      "name": "Arven's Greedent",
+      "pokemon": "Greedent",
+      "setName": "Destined Rivals",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv10",
+      "number": "159/182",
+      "rarity": "Rare",
+      "language": "English",
+      "artist": "Akira Komayama",
+      "imageSmall": "/assets/cards/arven-s-greedent-destined-rivals-159-182-small.webp",
+      "imageLarge": "/assets/cards/arven-s-greedent-destined-rivals-159-182.webp",
+      "setReleaseDate": "2025/05/30",
+      "whyItBelongs": "Arven's Greedent has slumped against a tree trunk on a sunny hillside, eyes closed and arms wrapped around its big bushy tail, with purple wildflowers at its feet.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "arven-s-greedent-destined-rivals-159-182",
+      "moods": [
+        "Propped Up"
+      ],
+      "searchKeywords": []
+    },
+    {
+      "apiId": "sv8-70",
+      "tcgdexId": "",
+      "name": "Togepi",
+      "pokemon": "Togepi",
+      "setName": "Surging Sparks",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv8",
+      "number": "070/191",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "Yoko Hishida",
+      "imageSmall": "/assets/cards/togepi-surging-sparks-070-191-small.webp",
+      "imageLarge": "/assets/cards/togepi-surging-sparks-070-191.webp",
+      "setReleaseDate": "2024/11/08",
+      "whyItBelongs": "Togepi lies in a meadow sprinkled with white and blue flowers, eyes shut in two happy curves and a small smile on its face.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "togepi-surging-sparks-070-191",
+      "moods": [
+        "Flower Beds"
+      ],
+      "searchKeywords": []
+    },
+    {
+      "apiId": "swsh5-68",
+      "tcgdexId": "",
+      "name": "Onix",
+      "pokemon": "Onix",
+      "setName": "Battle Styles",
+      "setSeries": "Sword & Shield",
+      "setId": "swsh5",
+      "number": "068/163",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "Naoyo Kimura",
+      "imageSmall": "/assets/cards/onix-battle-styles-068-163-small.webp",
+      "imageLarge": "/assets/cards/onix-battle-styles-068-163.webp",
+      "setReleaseDate": "2021/03/19",
+      "whyItBelongs": "Even a 28-foot rock snake takes a break: Onix has coiled up on a grassy field, chin resting on the ground and its eye heavy-lidded.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "onix-battle-styles-068-163",
+      "moods": [
+        "Face-Plant"
+      ],
+      "searchKeywords": []
+    },
+    {
       "apiId": "swsh8-10",
       "tcgdexId": "",
       "name": "Swadloon",

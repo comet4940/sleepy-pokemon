@@ -1,0 +1,141 @@
+{
+  "cards": [
+    {
+      "apiId": "rsv10pt5-89",
+      "tcgdexId": "",
+      "name": "Leavanny",
+      "pokemon": "Leavanny",
+      "setName": "White Flare",
+      "setSeries": "Scarlet & Violet",
+      "setId": "rsv10pt5",
+      "number": "89/86",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "mashu",
+      "imageSmall": "/assets/cards/leavanny-white-flare-89-86-small.webp",
+      "imageLarge": "/assets/cards/leavanny-white-flare-89-86.webp",
+      "setReleaseDate": "2025/07/18",
+      "whyItBelongs": "Leaf plus nanny, and this card earns the name. Leavanny stands over a whole nursery with its eyes closed and a smile: two Sewaddle have dozed off in their leaf hoods, a third is still wide awake, and Swadloon at the front looks thoroughly unimpressed.",
+      "createdAt": "2026-05-06T01:54:11.901Z",
+      "updatedAt": "2026-11-03T22:11:25.000Z",
+      "slug": "leavanny-white-flare-89-86",
+      "moods": [
+        "Cameo Sleepers",
+        "Pokémon Pillow",
+        "Flower Beds"
+      ],
+      "searchKeywords": [
+        "full art"
+      ]
+    },
+    {
+      "apiId": "rsv10pt5-91",
+      "tcgdexId": "",
+      "name": "Deerling",
+      "pokemon": "Deerling",
+      "setName": "White Flare",
+      "setSeries": "Scarlet & Violet",
+      "setId": "rsv10pt5",
+      "number": "91/86",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "takashi shiraishi",
+      "imageSmall": "/assets/cards/deerling-white-flare-91-86-small.webp",
+      "imageLarge": "/assets/cards/deerling-white-flare-91-86.webp",
+      "setReleaseDate": "2025/07/18",
+      "whyItBelongs": "Deerling has tucked its hooves underneath itself and settled onto the riverbed, eyes closed with a perfectly content little smile. Whether it’s actually dozing or simply enjoying the cool water is ambiguous, but it absolutely has the posture of someone who has no plans to move anytime soon.",
+      "createdAt": "2026-09-26T17:01:02.000Z",
+      "updatedAt": "2026-10-16T15:21:52.093Z",
+      "slug": "deerling-white-flare-91-86",
+      "moods": [
+        "Nap Watch",
+        "Water Naps"
+      ],
+      "searchKeywords": [
+        "full art"
+      ]
+    },
+    {
+      "apiId": "rsv10pt5-92",
+      "tcgdexId": "",
+      "name": "Sawsbuck",
+      "pokemon": "Sawsbuck",
+      "setName": "White Flare",
+      "setSeries": "Scarlet & Violet",
+      "setId": "rsv10pt5",
+      "number": "92/86",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "Yano Keiji",
+      "imageSmall": "/assets/cards/sawsbuck-white-flare-92-86-small.webp",
+      "imageLarge": "/assets/cards/sawsbuck-white-flare-92-86.webp",
+      "setReleaseDate": "2025/07/18",
+      "whyItBelongs": "Sawsbuck has stretched out in a grassy meadow and fallen completely asleep, its leafy antlers blending right into the surrounding greenery. The whole scene feels wonderfully still and summery. Less “found a shady nap spot” and more “became part of the landscape and powered down.”",
+      "createdAt": "2026-05-05T01:00:01.383Z",
+      "updatedAt": "2026-10-20T15:38:19.372Z",
+      "slug": "sawsbuck-white-flare-92-86",
+      "moods": [
+        "Face-Plant",
+        "Flower Beds"
+      ],
+      "searchKeywords": [
+        "full art"
+      ]
+    },
+    {
+      "apiId": "rsv10pt5-105",
+      "tcgdexId": "",
+      "name": "Oshawott",
+      "pokemon": "Oshawott",
+      "setName": "White Flare",
+      "setSeries": "Scarlet & Violet",
+      "setId": "rsv10pt5",
+      "number": "105/86",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "OKACHEKE",
+      "imageSmall": "/assets/cards/oshawott-white-flare-105-86-small.webp",
+      "imageLarge": "/assets/cards/oshawott-white-flare-105-86.webp",
+      "setReleaseDate": "2025/07/18",
+      "whyItBelongs": "Oshawott has curled up in a striped hammock above sparkling tropical water, paws tucked in and completely surrendered to an afternoon nap. It’s an especially charming contrast for a Pokémon whose Pokédex entry describes it as ready to retaliate immediately with its scalchop when attacked. Here, Oshawott is gloriously off duty; surrounded by flowers, warm sunlight, and shimmering water, the picture of a perfect island nap.",
+      "createdAt": "2026-05-05T00:49:20.067Z",
+      "updatedAt": "2026-10-21T15:56:43.728Z",
+      "slug": "oshawott-white-flare-105-86",
+      "moods": [
+        "Beach Naps"
+      ],
+      "searchKeywords": [
+        "full art"
+      ]
+    },
+    {
+      "apiId": "rsv10pt5-137",
+      "tcgdexId": "",
+      "name": "Liepard",
+      "pokemon": "Liepard",
+      "setName": "White Flare",
+      "setSeries": "Scarlet & Violet",
+      "setId": "rsv10pt5",
+      "number": "137/086",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "matazo",
+      "imageSmall": "/assets/cards/liepard-white-flare-137-086-small.webp",
+      "imageLarge": "/assets/cards/liepard-white-flare-137-086.webp",
+      "setReleaseDate": "2025/07/18",
+      "whyItBelongs": "Liepard is draped over a thick branch in dappled shade, one paw and its long tail hanging loose, its eyes narrowed nearly shut. Not quite asleep, perhaps, but well on its way.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "liepard-white-flare-137-086",
+      "moods": [
+        "Treetop Naps"
+      ],
+      "searchKeywords": [
+        "full art",
+        "cat",
+        "kitty",
+        "kitten"
+      ]
+    }
+  ]
+}

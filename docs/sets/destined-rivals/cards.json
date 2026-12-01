@@ -50,6 +50,30 @@
       "searchKeywords": []
     },
     {
+      "apiId": "sv10-159",
+      "tcgdexId": "",
+      "name": "Arven's Greedent",
+      "pokemon": "Greedent",
+      "setName": "Destined Rivals",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv10",
+      "number": "159/182",
+      "rarity": "Rare",
+      "language": "English",
+      "artist": "Akira Komayama",
+      "imageSmall": "/assets/cards/arven-s-greedent-destined-rivals-159-182-small.webp",
+      "imageLarge": "/assets/cards/arven-s-greedent-destined-rivals-159-182.webp",
+      "setReleaseDate": "2025/05/30",
+      "whyItBelongs": "Arven's Greedent has slumped against a tree trunk on a sunny hillside, eyes closed and arms wrapped around its big bushy tail, with purple wildflowers at its feet.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "arven-s-greedent-destined-rivals-159-182",
+      "moods": [
+        "Propped Up"
+      ],
+      "searchKeywords": []
+    },
+    {
       "apiId": "sv10-194",
       "tcgdexId": "",
       "name": "Misty's Lapras",
