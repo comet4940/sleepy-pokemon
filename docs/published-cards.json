@@ -155,6 +155,30 @@
       "searchKeywords": []
     },
     {
+      "apiId": "sm11-167",
+      "tcgdexId": "",
+      "name": "Slakoth",
+      "pokemon": "Slakoth",
+      "setName": "Unified Minds",
+      "setSeries": "Sun & Moon",
+      "setId": "sm11",
+      "number": "167/236",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "miki kudo",
+      "imageSmall": "/assets/cards/slakoth-unified-minds-167-236-small.webp",
+      "imageLarge": "/assets/cards/slakoth-unified-minds-167-236.webp",
+      "setReleaseDate": "2019/08/02",
+      "whyItBelongs": "Slakoth has rolled onto its back across a broad branch, hugging a spiky green fruit to its chest with its eyelids drooping halfway, while a Budew wanders the path below under a pink sky.",
+      "createdAt": "2026-12-01T06:00:00.000Z",
+      "updatedAt": "2026-12-01T06:00:00.000Z",
+      "slug": "slakoth-unified-minds-167-236",
+      "moods": [
+        "Treetop Naps"
+      ],
+      "searchKeywords": []
+    },
+    {
       "apiId": "swsh8-10",
       "tcgdexId": "",
       "name": "Swadloon",

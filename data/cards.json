@@ -181,6 +181,34 @@
       "priceType": "Normal"
     },
     {
+      "apiId": "sm11-167",
+      "tcgdexId": "",
+      "name": "Slakoth",
+      "pokemon": "Slakoth",
+      "setName": "Unified Minds",
+      "setSeries": "Sun & Moon",
+      "setId": "sm11",
+      "number": "167/236",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "miki kudo",
+      "imageSmall": "/assets/cards/slakoth-unified-minds-167-236-small.webp",
+      "imageLarge": "/assets/cards/slakoth-unified-minds-167-236.webp",
+      "setReleaseDate": "2019/08/02",
+      "notes": "Community suggestion (Nov 2026). The other Unified Minds Slakoth (168/236) is already listed. Details checked against TCGdex and Scrydex (sm11-167) and the card image.",
+      "createdAt": "2026-12-01T06:00:00.000Z",
+      "updatedAt": "2026-12-01T06:00:00.000Z",
+      "moods": [
+        "Treetop Naps"
+      ],
+      "searchKeywords": [],
+      "whyItBelongs": "Slakoth has rolled onto its back across a broad branch, hugging a spiky green fruit to its chest with its eyelids drooping halfway, while a Budew wanders the path below under a pink sky.",
+      "imageOrigin": "https://images.scrydex.com/pokemon/sm11-167/large",
+      "tcgplayerProductId": 195167,
+      "tcgplayerGroupId": 2464,
+      "priceType": "Normal"
+    },
+    {
       "apiId": "swsh8-10",
       "tcgdexId": "",
       "name": "Swadloon",
