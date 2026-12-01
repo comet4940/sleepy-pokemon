@@ -103,6 +103,8 @@ A card's sitemap date comes from its own `createdAt`/`updatedAt`, so a change th
 
 **Describe only what's in the art.** Look at the full-size image (`imageLarge`), not the thumbnail, before writing. Small details are easy to get wrong: who is asleep and who is awake, where they are (a ledge or the ground, a bed or a rug, indoors or out), and how they're lying (face down, or cheek on an arm). Leave out anything you can't see, and avoid guessing at what's going on outside the frame. Name trainers when you know who they are (Ace Trainer Dara, Professor Kukui, Drayton); search also finds them by name.
 
+**A Trainer's Pokémon card's portrait badge isn't part of the scene.** Cards like Larry's Dunsparce or Arven's Greedent show the Trainer's face in a small circle in a corner of the art. That circle only says whose Pokémon it is: don't describe the Trainer as present, watching or doing anything. Naming the Trainer is fine ("Like Trainer, like Pokémon"), as long as the note doesn't put them in the picture.
+
 **Mix up the shape.** One pattern repeated across the catalog makes every note read the same. Avoid these in particular:
 - the same opening words: over a hundred older notes start with "Cozy nap" or "Out cold";
 - the default formula "[Pokémon] has [settled/flopped/stretched out] on [place], eyes shut… [Artist]'s [style] makes/turns…";
