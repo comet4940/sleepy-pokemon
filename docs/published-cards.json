@@ -1,6 +1,184 @@
 {
   "cards": [
     {
+      "apiId": "sv6-182",
+      "tcgdexId": "",
+      "name": "Probopass",
+      "pokemon": "Probopass",
+      "setName": "Twilight Masquerade",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv6",
+      "number": "182/167",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "Kariya",
+      "imageSmall": "/assets/cards/probopass-twilight-masquerade-182-167-small.webp",
+      "imageLarge": "/assets/cards/probopass-twilight-masquerade-182-167.webp",
+      "setReleaseDate": "2024/05/24",
+      "whyItBelongs": "An umbrella propped overhead, flowers sprouting from its top, kids milling around the plaza, and in the middle of it all Probopass, with that top slid all the way down over its eyes.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "probopass-twilight-masquerade-182-167",
+      "moods": [
+        "Town Naps"
+      ],
+      "searchKeywords": [
+        "full art"
+      ]
+    },
+    {
+      "apiId": "rsv10pt5-137",
+      "tcgdexId": "",
+      "name": "Liepard",
+      "pokemon": "Liepard",
+      "setName": "White Flare",
+      "setSeries": "Scarlet & Violet",
+      "setId": "rsv10pt5",
+      "number": "137/086",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "matazo",
+      "imageSmall": "/assets/cards/liepard-white-flare-137-086-small.webp",
+      "imageLarge": "/assets/cards/liepard-white-flare-137-086.webp",
+      "setReleaseDate": "2025/07/18",
+      "whyItBelongs": "Liepard are known for vanishing without warning. This one isn't going anywhere: it's draped over a thick branch in dappled shade, one paw and its long tail dangling, eyes narrowed nearly shut.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "liepard-white-flare-137-086",
+      "moods": [
+        "Treetop Naps"
+      ],
+      "searchKeywords": [
+        "full art",
+        "cat",
+        "kitty",
+        "kitten"
+      ]
+    },
+    {
+      "apiId": "me2pt5-163",
+      "tcgdexId": "",
+      "name": "Larry's Dunsparce",
+      "pokemon": "Dunsparce",
+      "setName": "Ascended Heroes",
+      "setSeries": "Mega Evolution",
+      "setId": "me2pt5",
+      "number": "163/217",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "0313",
+      "imageSmall": "/assets/cards/larry-s-dunsparce-ascended-heroes-163-217-small.webp",
+      "imageLarge": "/assets/cards/larry-s-dunsparce-ascended-heroes-163-217.webp",
+      "setReleaseDate": "2026/01/30",
+      "whyItBelongs": "Like Trainer, like Pokémon: Larry's Dunsparce is flat out on the floor under a restaurant counter, eyes shut and wings folded.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "larry-s-dunsparce-ascended-heroes-163-217",
+      "moods": [
+        "Face-Plant"
+      ],
+      "searchKeywords": [
+        "indoor",
+        "inside"
+      ]
+    },
+    {
+      "apiId": "sv10-159",
+      "tcgdexId": "",
+      "name": "Arven's Greedent",
+      "pokemon": "Greedent",
+      "setName": "Destined Rivals",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv10",
+      "number": "159/182",
+      "rarity": "Rare",
+      "language": "English",
+      "artist": "Akira Komayama",
+      "imageSmall": "/assets/cards/arven-s-greedent-destined-rivals-159-182-small.webp",
+      "imageLarge": "/assets/cards/arven-s-greedent-destined-rivals-159-182.webp",
+      "setReleaseDate": "2025/05/30",
+      "whyItBelongs": "Its flavor text says Greedent drops everything, even a battle, the moment it spots a berry tree. Arven's Greedent has found a tree, but not for berries: it's asleep against the trunk, arms wrapped around its big bushy tail.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "arven-s-greedent-destined-rivals-159-182",
+      "moods": [
+        "Propped Up"
+      ],
+      "searchKeywords": []
+    },
+    {
+      "apiId": "sv8-70",
+      "tcgdexId": "",
+      "name": "Togepi",
+      "pokemon": "Togepi",
+      "setName": "Surging Sparks",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv8",
+      "number": "070/191",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "Yoko Hishida",
+      "imageSmall": "/assets/cards/togepi-surging-sparks-070-191-small.webp",
+      "imageLarge": "/assets/cards/togepi-surging-sparks-070-191.webp",
+      "setReleaseDate": "2024/11/08",
+      "whyItBelongs": "A shell full of joy, as its flavor text puts it, fast asleep in the flowers.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "togepi-surging-sparks-070-191",
+      "moods": [
+        "Flower Beds"
+      ],
+      "searchKeywords": []
+    },
+    {
+      "apiId": "swsh5-68",
+      "tcgdexId": "",
+      "name": "Onix",
+      "pokemon": "Onix",
+      "setName": "Battle Styles",
+      "setSeries": "Sword & Shield",
+      "setId": "swsh5",
+      "number": "068/163",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "Naoyo Kimura",
+      "imageSmall": "/assets/cards/onix-battle-styles-068-163-small.webp",
+      "imageLarge": "/assets/cards/onix-battle-styles-068-163.webp",
+      "setReleaseDate": "2021/03/19",
+      "whyItBelongs": "How does a 28-foot rock snake take a nap? Coiled up on the grass, chin on the ground, one heavy-lidded eye barely open.",
+      "createdAt": "2026-12-01T05:00:00.000Z",
+      "updatedAt": "2026-12-01T05:00:00.000Z",
+      "slug": "onix-battle-styles-068-163",
+      "moods": [
+        "Face-Plant"
+      ],
+      "searchKeywords": []
+    },
+    {
+      "apiId": "sm11-167",
+      "tcgdexId": "",
+      "name": "Slakoth",
+      "pokemon": "Slakoth",
+      "setName": "Unified Minds",
+      "setSeries": "Sun & Moon",
+      "setId": "sm11",
+      "number": "167/236",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "miki kudo",
+      "imageSmall": "/assets/cards/slakoth-unified-minds-167-236-small.webp",
+      "imageLarge": "/assets/cards/slakoth-unified-minds-167-236.webp",
+      "setReleaseDate": "2019/08/02",
+      "whyItBelongs": "Look down the hill and a Budew is still out for a walk under the pink sky. Slakoth has no such plans: it's on its back across a broad branch, a spiky green fruit hugged to its chest, eyelids drooping.",
+      "createdAt": "2026-12-01T06:00:00.000Z",
+      "updatedAt": "2026-12-01T06:00:00.000Z",
+      "slug": "slakoth-unified-minds-167-236",
+      "moods": [
+        "Treetop Naps"
+      ],
+      "searchKeywords": []
+    },
+    {
       "apiId": "swsh8-10",
       "tcgdexId": "",
       "name": "Swadloon",

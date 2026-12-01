@@ -79,6 +79,30 @@
       "searchKeywords": []
     },
     {
+      "apiId": "sm11-167",
+      "tcgdexId": "",
+      "name": "Slakoth",
+      "pokemon": "Slakoth",
+      "setName": "Unified Minds",
+      "setSeries": "Sun & Moon",
+      "setId": "sm11",
+      "number": "167/236",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "miki kudo",
+      "imageSmall": "/assets/cards/slakoth-unified-minds-167-236-small.webp",
+      "imageLarge": "/assets/cards/slakoth-unified-minds-167-236.webp",
+      "setReleaseDate": "2019/08/02",
+      "whyItBelongs": "Look down the hill and a Budew is still out for a walk under the pink sky. Slakoth has no such plans: it's on its back across a broad branch, a spiky green fruit hugged to its chest, eyelids drooping.",
+      "createdAt": "2026-12-01T06:00:00.000Z",
+      "updatedAt": "2026-12-01T06:00:00.000Z",
+      "slug": "slakoth-unified-minds-167-236",
+      "moods": [
+        "Treetop Naps"
+      ],
+      "searchKeywords": []
+    },
+    {
       "apiId": "sm11-168",
       "tcgdexId": "",
       "name": "Slakoth",
