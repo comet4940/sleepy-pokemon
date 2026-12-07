@@ -50,6 +50,30 @@
       "searchKeywords": []
     },
     {
+      "apiId": "sv10-106",
+      "tcgdexId": "",
+      "name": "Hippowdon",
+      "pokemon": "Hippowdon",
+      "setName": "Destined Rivals",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv10",
+      "number": "106/182",
+      "rarity": "Uncommon",
+      "language": "English",
+      "artist": "Minahamu",
+      "imageSmall": "/assets/cards/hippowdon-destined-rivals-106-182-small.webp",
+      "imageLarge": "/assets/cards/hippowdon-destined-rivals-106-182.webp",
+      "setReleaseDate": "2025/05/30",
+      "whyItBelongs": "Can a 661-pound Pokémon look drowsy? Hippowdon manages it: one heavy-lidded red eye and a yawn wide enough to show every tooth, at the mouth of its cave under a full moon.",
+      "createdAt": "2026-12-07T18:00:00.000Z",
+      "updatedAt": "2026-12-07T18:00:00.000Z",
+      "slug": "hippowdon-destined-rivals-106-182",
+      "moods": [
+        "Moonlit Naps"
+      ],
+      "searchKeywords": []
+    },
+    {
       "apiId": "sv10-159",
       "tcgdexId": "",
       "name": "Arven's Greedent",
