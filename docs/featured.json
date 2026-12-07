@@ -1,5 +1,5 @@
 {
-  "showing": "bulbasaur-stellar-crown-143-142",
+  "showing": "eevee-scarlet-and-violet-promos-173-150",
   "current": {
     "startsOn": "2026-10-25",
     "cards": [
@@ -42,6 +42,10 @@
     {
       "week": "2026-11-29",
       "card": "bulbasaur-stellar-crown-143-142"
+    },
+    {
+      "week": "2026-12-06",
+      "card": "eevee-scarlet-and-violet-promos-173-150"
     }
   ]
 }
