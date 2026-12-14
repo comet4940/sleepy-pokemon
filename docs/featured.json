@@ -1,5 +1,5 @@
 {
-  "showing": "eevee-scarlet-and-violet-promos-173-150",
+  "showing": "pawmi-paldean-fates-226-91",
   "current": {
     "startsOn": "2026-10-25",
     "cards": [
@@ -46,6 +46,10 @@
     {
       "week": "2026-12-06",
       "card": "eevee-scarlet-and-violet-promos-173-150"
+    },
+    {
+      "week": "2026-12-13",
+      "card": "pawmi-paldean-fates-226-91"
     }
   ]
 }
