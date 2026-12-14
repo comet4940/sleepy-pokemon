@@ -3,6 +3,35 @@
   "exportedAt": "2026-10-22T17:19:29.763Z",
   "cards": [
     {
+      "apiId": "sv3pt5-204",
+      "tcgdexId": "",
+      "name": "Giovanni's Charisma",
+      "pokemon": "Persian",
+      "setName": "151",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv3pt5",
+      "number": "204/165",
+      "rarity": "Special Illustration Rare",
+      "language": "English",
+      "artist": "Hideki Ishikawa",
+      "imageSmall": "/assets/cards/giovanni-s-charisma-151-204-165-small.webp",
+      "imageLarge": "/assets/cards/giovanni-s-charisma-151-204-165.webp",
+      "setReleaseDate": "2023/09/22",
+      "notes": "Community suggestion (Dec 2026). Details checked against TCGdex and Scrydex (sv3pt5-204) and the card image. Supporter card; the sleeper is Persian.",
+      "createdAt": "2026-12-14T18:00:00.000Z",
+      "updatedAt": "2026-12-14T18:00:00.000Z",
+      "moods": [
+        "Couch & Cushion",
+        "Nap Watch"
+      ],
+      "searchKeywords": [],
+      "whyItBelongs": "Giovanni runs Team Rocket, but Persian decides when he gets up. Anyone who’s ever had a cat fall asleep on them knows the rule. Even the boss has to wait.",
+      "imageOrigin": "https://images.scrydex.com/pokemon/sv3pt5-204/large",
+      "tcgplayerProductId": 517050,
+      "tcgplayerGroupId": 23237,
+      "priceType": "Holofoil"
+    },
+    {
       "apiId": "swsh12-60",
       "tcgdexId": "",
       "name": "Drowzee",
