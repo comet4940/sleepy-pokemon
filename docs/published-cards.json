@@ -1,6 +1,31 @@
 {
   "cards": [
     {
+      "apiId": "sv3pt5-204",
+      "tcgdexId": "",
+      "name": "Giovanni's Charisma",
+      "pokemon": "Persian",
+      "setName": "151",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv3pt5",
+      "number": "204/165",
+      "rarity": "Special Illustration Rare",
+      "language": "English",
+      "artist": "Hideki Ishikawa",
+      "imageSmall": "/assets/cards/giovanni-s-charisma-151-204-165-small.webp",
+      "imageLarge": "/assets/cards/giovanni-s-charisma-151-204-165.webp",
+      "setReleaseDate": "2023/09/22",
+      "whyItBelongs": "The boss of Team Rocket sits in his penthouse with a Poké Ball in hand, a wall of trophies behind him and the city lit up outside. Persian isn't watching any of it. It's stretched along the red velvet sofa against his side, one paw on his knee, chin tilted up and eyes shut, with the faintest smile.",
+      "createdAt": "2026-12-14T18:00:00.000Z",
+      "updatedAt": "2026-12-14T18:00:00.000Z",
+      "slug": "giovanni-s-charisma-151-204-165",
+      "moods": [
+        "Couch & Cushion",
+        "Nap Watch"
+      ],
+      "searchKeywords": []
+    },
+    {
       "apiId": "swsh12-60",
       "tcgdexId": "",
       "name": "Drowzee",
