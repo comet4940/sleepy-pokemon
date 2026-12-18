@@ -3,6 +3,35 @@
   "exportedAt": "2026-10-22T17:19:29.763Z",
   "cards": [
     {
+      "apiId": "sv4pt5-224",
+      "tcgdexId": "",
+      "name": "Wugtrio",
+      "pokemon": "Wugtrio",
+      "setName": "Paldean Fates",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv4pt5",
+      "number": "224/91",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "Tetsu Kayama",
+      "imageSmall": "/assets/cards/wugtrio-paldean-fates-224-91-small.webp",
+      "imageLarge": "/assets/cards/wugtrio-paldean-fates-224-91.webp",
+      "setReleaseDate": "2024/01/26",
+      "notes": "Community suggestion (Dec 2026). Details checked against TCGdex and Scrydex (sv4pt5-224) and the card image. The sleeping Wugtrio is the trio by the rock on the right.",
+      "createdAt": "2026-12-18T18:00:00.000Z",
+      "updatedAt": "2026-12-18T18:00:00.000Z",
+      "moods": [
+        "Water Naps",
+        "Nap Watch"
+      ],
+      "searchKeywords": [],
+      "whyItBelongs": "Every Wugtrio on the seabed has popped up to look around. Except one trio on the right, which has decided that three heads can sleep in just as easily as one.",
+      "imageOrigin": "https://images.scrydex.com/pokemon/sv4pt5-224/large",
+      "tcgplayerProductId": 534731,
+      "tcgplayerGroupId": 23353,
+      "priceType": "Holofoil"
+    },
+    {
       "apiId": "sv3pt5-204",
       "tcgdexId": "",
       "name": "Giovanni's Charisma",

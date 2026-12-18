@@ -1,6 +1,31 @@
 {
   "cards": [
     {
+      "apiId": "sv4pt5-224",
+      "tcgdexId": "",
+      "name": "Wugtrio",
+      "pokemon": "Wugtrio",
+      "setName": "Paldean Fates",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv4pt5",
+      "number": "224/91",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "Tetsu Kayama",
+      "imageSmall": "/assets/cards/wugtrio-paldean-fates-224-91-small.webp",
+      "imageLarge": "/assets/cards/wugtrio-paldean-fates-224-91.webp",
+      "setReleaseDate": "2024/01/26",
+      "whyItBelongs": "Every Wugtrio on the seabed has popped up to look around. Except one trio on the right, which has decided that three heads can sleep in just as easily as one.",
+      "createdAt": "2026-12-18T18:00:00.000Z",
+      "updatedAt": "2026-12-18T18:00:00.000Z",
+      "slug": "wugtrio-paldean-fates-224-91",
+      "moods": [
+        "Water Naps",
+        "Nap Watch"
+      ],
+      "searchKeywords": []
+    },
+    {
       "apiId": "sv3pt5-204",
       "tcgdexId": "",
       "name": "Giovanni's Charisma",
