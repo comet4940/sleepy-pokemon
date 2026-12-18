@@ -3,6 +3,35 @@
   "exportedAt": "2026-10-22T17:19:29.763Z",
   "cards": [
     {
+      "apiId": "sv4pt5-224",
+      "tcgdexId": "",
+      "name": "Wugtrio",
+      "pokemon": "Wugtrio",
+      "setName": "Paldean Fates",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv4pt5",
+      "number": "224/091",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "Tetsu Kayama",
+      "imageSmall": "/assets/cards/wugtrio-paldean-fates-224-091-small.webp",
+      "imageLarge": "/assets/cards/wugtrio-paldean-fates-224-091.webp",
+      "setReleaseDate": "2024/01/26",
+      "notes": "Community suggestion (Dec 2026). Details checked against TCGdex and Scrydex (sv4pt5-224) and the card image. The sleeping Wugtrio is the trio by the rock on the right.",
+      "createdAt": "2026-12-18T18:00:00.000Z",
+      "updatedAt": "2026-12-18T18:00:00.000Z",
+      "moods": [
+        "Water Naps",
+        "Nap Watch"
+      ],
+      "searchKeywords": [],
+      "whyItBelongs": "Every Wugtrio on the seabed has popped up to look around. Except one trio on the right, which has decided that three heads can sleep in just as easily as one.",
+      "imageOrigin": "https://images.scrydex.com/pokemon/sv4pt5-224/large",
+      "tcgplayerProductId": 534731,
+      "tcgplayerGroupId": 23353,
+      "priceType": "Holofoil"
+    },
+    {
       "apiId": "sv3pt5-204",
       "tcgdexId": "",
       "name": "Giovanni's Charisma",
@@ -5499,7 +5528,7 @@
       "setName": "Paldean Fates",
       "setSeries": "Scarlet & Violet",
       "setId": "sv4pt5",
-      "number": "226/91",
+      "number": "226/091",
       "rarity": "Illustration Rare",
       "language": "English",
       "artist": "REND",
@@ -5509,7 +5538,7 @@
       "setReleaseDate": "2024/01/26",
       "notes": "Pawmi from Paldean Fates 226/91 is included in this guide as a sleepy Pokemon card for collectors building a calm, cozy, or nap-themed binder. As an Illustration Rare, it has the kind of full-art presence that works especially well as a visual anchor in a themed binder layout. The card is illustrated by REND, which is useful context for collectors who like arranging pages by artist as well as by Pokemon. Its approachable market price makes it a strong budget pick for building out a sleepy Pokemon binder page. It fits especially well in a modern Scarlet & Violet-era binder page built around soft, restful, or cozy card art.",
       "createdAt": "2026-05-05T00:52:32.523Z",
-      "updatedAt": "2026-10-18T14:34:22.747Z",
+      "updatedAt": "2026-12-18T18:00:00.000Z",
       "moods": [
         "Pokémon Pillow",
         "Flower Beds",
@@ -5521,7 +5550,8 @@
       "whyItBelongs": "Cozy nap curled into an orange puff. REND captures Pawmi deep in slumber on the sunlit floorboards among warm wooden toys.",
       "tcgplayerProductId": 534739,
       "tcgplayerGroupId": 23353,
-      "imageOrigin": "https://images.pokemontcg.io/sv4pt5/226_hires.png"
+      "imageOrigin": "https://images.pokemontcg.io/sv4pt5/226_hires.png",
+      "slug": "pawmi-paldean-fates-226-91"
     },
     {
       "apiId": "sv1-209",
