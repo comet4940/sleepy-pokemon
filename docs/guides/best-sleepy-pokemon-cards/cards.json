@@ -408,12 +408,13 @@
       "imageSmall": "/assets/cards/pawmi-paldean-fates-226-91-small.webp",
       "imageLarge": "/assets/cards/pawmi-paldean-fates-226-91.webp",
       "setReleaseDate": "2024/01/26",
-      "whyItBelongs": "Cozy nap curled into an orange puff. REND captures Pawmi deep in slumber on the sunlit floorboards among warm wooden toys.",
+      "whyItBelongs": "Four Pawmi have dozed off in a sunny meadow. The shiny one in the middle is the only one still awake.",
       "createdAt": "2026-05-05T00:52:32.523Z",
       "updatedAt": "2026-12-18T18:00:00.000Z",
       "slug": "pawmi-paldean-fates-226-91",
       "moods": [
-        "Pokémon Pillow",
+        "Group Naps",
+        "Nap Watch",
         "Flower Beds",
         "Sunbeam Naps"
       ],
