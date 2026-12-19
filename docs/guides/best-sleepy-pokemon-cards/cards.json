@@ -408,12 +408,13 @@
       "imageSmall": "/assets/cards/pawmi-paldean-fates-226-91-small.webp",
       "imageLarge": "/assets/cards/pawmi-paldean-fates-226-91.webp",
       "setReleaseDate": "2024/01/26",
-      "whyItBelongs": "Cozy nap curled into an orange puff. REND captures Pawmi deep in slumber on the sunlit floorboards among warm wooden toys.",
+      "whyItBelongs": "Four out of five Pawmi agree: a mossy hollow full of afternoon sunbeams is no place to stay awake. The orange four have given in completely, sprawled across the ledge and tucked into the wildflowers, while the lone shiny sits wide awake beside an untouched Oran Berry. Either it’s on watch duty, or it’s the huddle’s only insomniac.",
       "createdAt": "2026-05-05T00:52:32.523Z",
       "updatedAt": "2026-12-18T18:00:00.000Z",
       "slug": "pawmi-paldean-fates-226-91",
       "moods": [
-        "Pokémon Pillow",
+        "Group Naps",
+        "Nap Watch",
         "Flower Beds",
         "Sunbeam Naps"
       ],
