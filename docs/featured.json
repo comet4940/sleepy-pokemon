@@ -1,5 +1,5 @@
 {
-  "showing": "pawmi-paldean-fates-226-91",
+  "showing": "espurr-perfect-order-95-88",
   "current": {
     "startsOn": "2026-10-25",
     "cards": [
@@ -50,6 +50,10 @@
     {
       "week": "2026-12-13",
       "card": "pawmi-paldean-fates-226-91"
+    },
+    {
+      "week": "2026-12-20",
+      "card": "espurr-perfect-order-95-88"
     }
   ]
 }
