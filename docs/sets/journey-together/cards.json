@@ -132,6 +132,30 @@
       "searchKeywords": [
         "full art"
       ]
+    },
+    {
+      "apiId": "sv9-169",
+      "tcgdexId": "",
+      "name": "Noibat",
+      "pokemon": "Noibat",
+      "setName": "Journey Together",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv9",
+      "number": "169/159",
+      "rarity": "Illustration Rare",
+      "language": "English",
+      "artist": "sowsow",
+      "imageSmall": "/assets/cards/noibat-journey-together-169-159-small.webp",
+      "imageLarge": "/assets/cards/noibat-journey-together-169-159.webp",
+      "setReleaseDate": "2025/03/28",
+      "whyItBelongs": "Noibat set out to find fruit, found it, and called it a day. It’s still holding the berries.",
+      "createdAt": "2026-12-23T18:00:00.000Z",
+      "updatedAt": "2026-12-23T18:00:00.000Z",
+      "slug": "noibat-journey-together-169-159",
+      "moods": [
+        "Food Coma"
+      ],
+      "searchKeywords": []
     }
   ]
 }
