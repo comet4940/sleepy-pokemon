@@ -31,6 +31,32 @@
       ]
     },
     {
+      "apiId": "ex16-62",
+      "tcgdexId": "",
+      "name": "Skitty",
+      "pokemon": "Skitty",
+      "setName": "EX Power Keepers",
+      "setSeries": "EX",
+      "setId": "ex14",
+      "number": "62/108",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "Tomokazu Komiya",
+      "imageSmall": "/assets/cards/skitty-ex-power-keepers-62-108-small.webp",
+      "imageLarge": "/assets/cards/skitty-ex-power-keepers-62-108.webp",
+      "setReleaseDate": "2007/02/14",
+      "whyItBelongs": "Some cats sleep in boxes. Skitty has picked a bamboo stalk, hugged it tight, and dozed off grinning.",
+      "createdAt": "2026-12-23T18:00:00.000Z",
+      "updatedAt": "2026-12-23T18:00:00.000Z",
+      "slug": "skitty-ex-power-keepers-62-108",
+      "moods": [
+        "Hug Buddy"
+      ],
+      "searchKeywords": [
+        "cat"
+      ]
+    },
+    {
       "apiId": "sv5-167",
       "tcgdexId": "",
       "name": "Litten",
@@ -274,6 +300,28 @@
         "Couch & Cushion",
         "Nap Watch"
       ],
+      "searchKeywords": []
+    },
+    {
+      "apiId": "base2-42",
+      "tcgdexId": "",
+      "name": "Persian",
+      "pokemon": "Persian",
+      "setName": "Jungle",
+      "setSeries": "Base",
+      "setId": "base2",
+      "number": "42/64",
+      "rarity": "Uncommon",
+      "language": "English",
+      "artist": "Kagemaru Himeno",
+      "imageSmall": "/assets/cards/persian-jungle-42-64-small.webp",
+      "imageLarge": "/assets/cards/persian-jungle-42-64.webp",
+      "setReleaseDate": "1999/06/16",
+      "whyItBelongs": "Persian is only half asleep, which for a cat counts as a perfectly good nap.",
+      "createdAt": "2026-12-23T18:00:00.000Z",
+      "updatedAt": "2026-12-23T18:00:00.000Z",
+      "slug": "persian-jungle-42-64",
+      "moods": [],
       "searchKeywords": []
     },
     {
@@ -551,6 +599,32 @@
         "cat",
         "kitty",
         "kitten"
+      ]
+    },
+    {
+      "apiId": "sv4pt5-232",
+      "tcgdexId": "",
+      "name": "Mew ex",
+      "pokemon": "Mew",
+      "setName": "Paldean Fates",
+      "setSeries": "Scarlet & Violet",
+      "setId": "sv4pt5",
+      "number": "232/091",
+      "rarity": "Special Illustration Rare",
+      "language": "English",
+      "artist": "USGMEN",
+      "imageSmall": "/assets/cards/mew-ex-paldean-fates-232-091-small.webp",
+      "imageLarge": "/assets/cards/mew-ex-paldean-fates-232-091.webp",
+      "setReleaseDate": "2024/01/26",
+      "whyItBelongs": "The ability on this card is called Restart. Mew has apparently decided that means a nap first.",
+      "createdAt": "2026-12-23T18:00:00.000Z",
+      "updatedAt": "2026-12-23T18:00:00.000Z",
+      "slug": "mew-ex-paldean-fates-232-091",
+      "moods": [
+        "Dream Sequence"
+      ],
+      "searchKeywords": [
+        "cat"
       ]
     },
     {
