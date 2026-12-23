@@ -6592,7 +6592,7 @@
       "setName": "Mega Evolution",
       "setSeries": "Mega Evolution",
       "setId": "me1",
-      "number": "4/132",
+      "number": "004/132",
       "rarity": "Common",
       "language": "English",
       "artist": "aspara",
@@ -6602,7 +6602,7 @@
       "setReleaseDate": "2025/09/26",
       "notes": "Exeggcute from Mega Evolution 4/132 is included in this guide because part of the group is asleep along the roof, making it a small but valid sleepy detail for completionist collectors. Suggested by GitHub issue #7.",
       "createdAt": "2026-09-16T01:07:10.520Z",
-      "updatedAt": "2026-10-17T14:11:42.703Z",
+      "updatedAt": "2026-12-23T18:00:00.000Z",
       "moods": [
         "Group Naps"
       ],
@@ -6610,7 +6610,8 @@
       "whyItBelongs": "Group nap hidden under garden leaves. Aspara captures the cracked little egg crew resting together in the rich garden dirt.",
       "tcgplayerProductId": 654343,
       "tcgplayerGroupId": 24380,
-      "imageOrigin": "https://images.pokemontcg.io/me1/4_hires.png"
+      "imageOrigin": "https://images.pokemontcg.io/me1/4_hires.png",
+      "slug": "exeggcute-mega-evolution-4-132"
     },
     {
       "apiId": "me2pt5-175",
