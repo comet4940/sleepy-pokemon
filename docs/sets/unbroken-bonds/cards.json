@@ -49,6 +49,30 @@
       "searchKeywords": []
     },
     {
+      "apiId": "sm10-42",
+      "tcgdexId": "",
+      "name": "Slowpoke",
+      "pokemon": "Slowpoke",
+      "setName": "Unbroken Bonds",
+      "setSeries": "Sun & Moon",
+      "setId": "sm10",
+      "number": "42/214",
+      "rarity": "Common",
+      "language": "English",
+      "artist": "Kouki Saitou",
+      "imageSmall": "/assets/cards/slowpoke-unbroken-bonds-42-214-small.webp",
+      "imageLarge": "/assets/cards/slowpoke-unbroken-bonds-42-214.webp",
+      "setReleaseDate": "2019/05/03",
+      "whyItBelongs": "Legend says it rains whenever Slowpoke yawns. With a yawn this big in the middle of a hot spring, someone should check the forecast.",
+      "createdAt": "2026-12-23T18:00:00.000Z",
+      "updatedAt": "2026-12-23T18:00:00.000Z",
+      "slug": "slowpoke-unbroken-bonds-42-214",
+      "moods": [
+        "Water Naps"
+      ],
+      "searchKeywords": []
+    },
+    {
       "apiId": "sm10-79",
       "tcgdexId": "",
       "name": "Espurr",
