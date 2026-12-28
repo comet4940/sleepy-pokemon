@@ -1,5 +1,5 @@
 {
-  "showing": "espurr-perfect-order-95-88",
+  "showing": "zorua-shrouded-fable-75-64",
   "current": {
     "startsOn": "2026-10-25",
     "cards": [
@@ -54,6 +54,10 @@
     {
       "week": "2026-12-20",
       "card": "espurr-perfect-order-95-88"
+    },
+    {
+      "week": "2026-12-27",
+      "card": "zorua-shrouded-fable-75-64"
     }
   ]
 }
