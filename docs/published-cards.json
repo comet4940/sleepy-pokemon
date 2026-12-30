@@ -1,6 +1,28 @@
 {
   "cards": [
     {
+      "apiId": "",
+      "tcgdexId": "",
+      "name": "Ooyama's Pikachu",
+      "pokemon": "Pikachu",
+      "setName": "Vending Machine Series 3",
+      "setSeries": "Vending Machine",
+      "setId": "vending3-jp",
+      "number": "25",
+      "rarity": "Common",
+      "language": "Japanese",
+      "artist": "OOYAMA",
+      "imageSmall": "/assets/cards/ooyama-s-pikachu-vending-machine-series-3-25-small.webp",
+      "imageLarge": "/assets/cards/ooyama-s-pikachu-vending-machine-series-3-25.webp",
+      "setReleaseDate": "1998/11/24",
+      "whyItBelongs": "Eyes closed, perfectly innocent. Its attack is called Pretend to Sleep, so keep your distance.",
+      "createdAt": "2026-12-30T18:00:00.000Z",
+      "updatedAt": "2026-12-30T18:00:00.000Z",
+      "slug": "ooyama-s-pikachu-vending-machine-series-3-25",
+      "moods": [],
+      "searchKeywords": []
+    },
+    {
       "apiId": "sv4pt5-232",
       "tcgdexId": "",
       "name": "Mew ex",
